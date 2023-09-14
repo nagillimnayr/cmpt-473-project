@@ -1,0 +1,5 @@
+C:\Users\user\source\repos\GroupCommunity\GroupCommunity\obj\Debug\GroupCommunity.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\GroupCommunity\GroupCommunity\obj\Debug\GroupCommunity.Form1.resources
+C:\Users\user\source\repos\GroupCommunity\GroupCommunity\obj\Debug\GroupCommunity.Properties.Resources.resources
+C:\Users\user\source\repos\GroupCommunity\GroupCommunity\obj\Debug\GroupCommunity.csproj.GenerateResource.cache
+C:\Users\user\source\repos\GroupCommunity\GroupCommunity\obj\Debug\GroupCommunity.csproj.CoreCompileInputs.cache

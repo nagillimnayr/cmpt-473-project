@@ -1,0 +1,7 @@
+\\Mac\Home\Desktop\CarpetCalculateMehtods\CarpetCalculateMehtods\bin\Debug\CarpetCalculateMehtods.exe.config
+\\Mac\Home\Desktop\CarpetCalculateMehtods\CarpetCalculateMehtods\bin\Debug\CarpetCalculateMehtods.exe
+\\Mac\Home\Desktop\CarpetCalculateMehtods\CarpetCalculateMehtods\bin\Debug\CarpetCalculateMehtods.pdb
+\\Mac\Home\Desktop\CarpetCalculateMehtods\CarpetCalculateMehtods\obj\Debug\CarpetCalculateMehtods.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\CarpetCalculateMehtods\CarpetCalculateMehtods\obj\Debug\CarpetCalculateMehtods.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\CarpetCalculateMehtods\CarpetCalculateMehtods\obj\Debug\CarpetCalculateMehtods.exe
+\\Mac\Home\Desktop\CarpetCalculateMehtods\CarpetCalculateMehtods\obj\Debug\CarpetCalculateMehtods.pdb

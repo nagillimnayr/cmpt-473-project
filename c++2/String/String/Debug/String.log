@@ -1,0 +1,23 @@
+﻿  Source.cpp
+C:\Users\300219554\Desktop\String\String\Source.cpp(25,19): error C2955: 'MyString': use of class template requires template argument list
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(25,11): error C2955: 'MyString': use of class template requires template argument list
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(25,21): error C2509: '{ctor}': member function not declared in 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(29,11): error C2955: 'MyString': use of class template requires template argument list
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(29,37): error C2509: '{ctor}': member function not declared in 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(43,11): error C2955: 'MyString': use of class template requires template argument list
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(43,41): error C2509: '{ctor}': member function not declared in 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(53,21): error C2955: 'MyString': use of class template requires template argument list
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(53,52): error C2509: '=': member function not declared in 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(69,19): error C2955: 'MyString': use of class template requires template argument list
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(69,41): error C2509: '[]': member function not declared in 'MyString'
+C:\Users\300219554\Desktop\String\String\Source.cpp(6): message : see declaration of 'MyString'

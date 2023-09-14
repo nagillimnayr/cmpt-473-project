@@ -1,0 +1,16 @@
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\bin\Debug\net5.0\CindyX_Assign1.exe
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\bin\Debug\net5.0\CindyX_Assign1.deps.json
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\bin\Debug\net5.0\CindyX_Assign1.runtimeconfig.json
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\bin\Debug\net5.0\CindyX_Assign1.runtimeconfig.dev.json
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\bin\Debug\net5.0\CindyX_Assign1.dll
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\bin\Debug\net5.0\ref\CindyX_Assign1.dll
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\bin\Debug\net5.0\CindyX_Assign1.pdb
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\CindyX_Assign1.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\CindyX_Assign1.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\CindyX_Assign1.AssemblyInfoInputs.cache
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\CindyX_Assign1.AssemblyInfo.cs
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\CindyX_Assign1.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\CindyX_Assign1.dll
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\ref\CindyX_Assign1.dll
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\CindyX_Assign1.pdb
+\\Mac\Home\Desktop\CindyX_Assign1\CindyX_Assign1\obj\Debug\net5.0\CindyX_Assign1.genruntimeconfig.cache

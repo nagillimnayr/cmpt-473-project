@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\bin\Debug\CindyX_Assign2.exe.config
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\bin\Debug\CindyX_Assign2.exe
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\bin\Debug\CindyX_Assign2.pdb
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\obj\Debug\CindyX_Assign2.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\obj\Debug\CindyX_Assign2.Form1.resources
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\obj\Debug\CindyX_Assign2.Properties.Resources.resources
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\obj\Debug\CindyX_Assign2.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\obj\Debug\CindyX_Assign2.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\obj\Debug\CindyX_Assign2.exe
+\\Mac\Home\Desktop\CindyX_Assign2\CindyX_Assign2\obj\Debug\CindyX_Assign2.pdb

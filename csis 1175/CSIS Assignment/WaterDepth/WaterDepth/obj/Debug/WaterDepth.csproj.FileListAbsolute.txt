@@ -1,0 +1,5 @@
+\\Mac\Home\Desktop\CSIS Assignment\WaterDepth\WaterDepth\obj\Debug\WaterDepth.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\CSIS Assignment\WaterDepth\WaterDepth\obj\Debug\WaterDepth.Form1.resources
+\\Mac\Home\Desktop\CSIS Assignment\WaterDepth\WaterDepth\obj\Debug\WaterDepth.Properties.Resources.resources
+\\Mac\Home\Desktop\CSIS Assignment\WaterDepth\WaterDepth\obj\Debug\WaterDepth.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\CSIS Assignment\WaterDepth\WaterDepth\obj\Debug\WaterDepth.csproj.CoreCompileInputs.cache

@@ -1,0 +1,11 @@
+debug/buttonframe.o
+debug/main.o
+debug/mainwindow.o
+debug/operationframe.o
+debug/resultframe.o
+debug/shapeframe.o
+debug/moc_buttonframe.o
+debug/moc_mainwindow.o
+debug/moc_operationframe.o
+debug/moc_resultframe.o
+debug/moc_shapeframe.o

@@ -1,0 +1,11 @@
+release/buttonframe.o
+release/main.o
+release/mainwindow.o
+release/operationframe.o
+release/resultframe.o
+release/shapeframe.o
+release/moc_buttonframe.o
+release/moc_mainwindow.o
+release/moc_operationframe.o
+release/moc_resultframe.o
+release/moc_shapeframe.o
