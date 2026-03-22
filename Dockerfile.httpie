@@ -19,3 +19,5 @@ WORKDIR /ws
 
 # Copy source code
 COPY . .
+
+RUN make install 
