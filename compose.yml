@@ -1,0 +1,11 @@
+services:
+  httpie:
+    container_name: httpie
+    build:
+      dockerfile: Dockerfile.httpie
+    restart: unless-stopped
+    privileged: true 
+    tty: true
+    command: source venv/bin/activate && bash
+    volumes:
+      - .:/ws
