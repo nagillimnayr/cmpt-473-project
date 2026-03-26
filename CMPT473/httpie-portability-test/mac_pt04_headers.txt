@@ -1,0 +1,10 @@
+{
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate", 
+    "Host": "httpbin.org", 
+    "User-Agent": "HTTPie/3.2.4", 
+    "X-Amzn-Trace-Id": "Root=1-69c42269-1081513763e1616f5c89f3be", 
+    "X-Custom-Header": "TestValue"
+  }
+}

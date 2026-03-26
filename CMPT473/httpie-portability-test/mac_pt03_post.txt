@@ -1,0 +1,22 @@
+{
+  "args": {}, 
+  "data": "{\"name\": \"John\", \"age\": 30, \"active\": true}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "application/json, */*;q=0.5", 
+    "Accept-Encoding": "gzip, deflate", 
+    "Content-Length": "43", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "HTTPie/3.2.4", 
+    "X-Amzn-Trace-Id": "Root=1-69c42260-7786ab400a5616a021b66688"
+  }, 
+  "json": {
+    "active": true, 
+    "age": 30, 
+    "name": "John"
+  }, 
+  "origin": "38.190.56.159", 
+  "url": "https://httpbin.org/post"
+}

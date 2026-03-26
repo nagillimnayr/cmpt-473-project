@@ -1,0 +1,15 @@
+{
+  "args": {
+    "page": "1", 
+    "search": "hello"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate", 
+    "Host": "httpbin.org", 
+    "User-Agent": "HTTPie/3.2.4", 
+    "X-Amzn-Trace-Id": "Root=1-69c4238a-6e9e739643a32a317a2471c4"
+  }, 
+  "origin": "38.190.56.159", 
+  "url": "https://httpbin.org/get?search=hello&page=1"
+}
