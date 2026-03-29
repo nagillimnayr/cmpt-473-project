@@ -1,0 +1,1 @@
+GET http://example.com X-Empty: X-Col`n::value

@@ -1,0 +1,78 @@
+# Methods
+"GET"
+"POST"
+"PUT"
+"DELETE"
+"PATCH"
+"HEAD"
+"OPTIONS"
+
+# URL components
+"http://"
+"https://"
+"/"
+"://"
+"?"
+"&"
+"="
+
+# Headers
+"Content-Type:"
+"Accept:"
+"Authorization:"
+"User-Agent:"
+"X-Test:"
+"Cookie:"
+
+# Header values
+"application/json"
+"text/plain"
+"multipart/form-data"
+
+# Data operators (critical for HTTPie grammar)
+"="
+"=="
+":="
+":=="
+"@"
+
+# JSON fragments
+"{"
+"}"
+"["
+"]"
+":"
+","
+"\""
+"true"
+"false"
+"null"
+
+# Auth / flags
+"-a"
+"--auth"
+"--json"
+"--form"
+"--multipart"
+"--verbose"
+"--debug"
+"--timeout"
+
+# Common tokens
+"foo"
+"bar"
+"baz"
+"123"
+"0"
+"null"
+
+# File paths
+"/etc/passwd"
+"/etc/hosts"
+"file.txt"
+
+# Edge-case tokens
+":"
+"::"
+":::"
+"===="

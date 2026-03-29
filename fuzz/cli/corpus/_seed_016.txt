@@ -1,0 +1,1 @@
+POST http://example.com file@/etc/hosts
