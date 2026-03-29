@@ -6,6 +6,10 @@ services:
     restart: unless-stopped
     privileged: true 
     tty: true
-    command: source venv/bin/activate && bash
+    environment:
+      - VIRTUAL_ENV=/ws/venv
+      # - PATH=/ws/venv/bin:$PATH
+    working_dir: /ws
+    command: bash
     volumes:
       - .:/ws
