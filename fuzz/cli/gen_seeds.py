@@ -16,7 +16,6 @@ seeds = [
     "POST http://example.com foo:='{\"a\":1,\"b\":[1,2,3]}'",
     "PUT http://example.com foo:='{\"a\":1,\"b\":[1,2,3]}'",
     "POST https://api.example.com foo=bar X-Test:1 q==search debug:=true",
-    "GET http://example.com -a user:pass",
     "POST http://example.com file@/etc/hosts",
 
     # Binary-ish / weird tokens
