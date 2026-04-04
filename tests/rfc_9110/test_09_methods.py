@@ -18,7 +18,6 @@ def test_get(url):
     result = subprocess.run(
         ["http", "--pretty=none", "--ignore-stdin", "--print=H", "GET", f"{url}/get"], capture_output=True, text=True
     )
-    print(result.stdout)
     assert "GET /get HTTP/1.1" in result.stdout
 
 @pytest.mark.section_9_3_1
