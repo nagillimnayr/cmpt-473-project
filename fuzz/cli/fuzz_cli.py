@@ -65,7 +65,6 @@ def TestOneInput(data: bytes):
         raise
 
 def main():
-
     atheris.Setup(sys.argv, TestOneInput)
     atheris.Fuzz()
 
